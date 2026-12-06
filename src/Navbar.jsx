@@ -45,7 +45,7 @@ const Navbar = () => {
 
           {/* logo icon */}
           <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpU1G6vS9xhloATb48u6s51EgGFNijIyg31g&s"
+            src="/jijau-logo.jpeg"
             alt="Jijau Logo"
             className="w-10 h-10 sm:w-12 sm:h-12 object-contain relative z-10 group-hover:scale-105 transition duration-300"
           />

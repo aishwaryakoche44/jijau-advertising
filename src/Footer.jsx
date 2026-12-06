@@ -27,7 +27,7 @@ const Footer = () => {
 
             <div className="flex items-center gap-4 mb-6 group">
               <img
-                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpU1G6vS9xhloATb48u6s51EgGFNijIyg31g&s"
+                src="/jijau-logo.jpeg"
                 alt="Logo"
                 className="w-10 h-8 object-contain mix-blend-lighten transition-transform duration-500 group-hover:scale-110"
               />
